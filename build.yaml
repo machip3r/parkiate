@@ -1,0 +1,11 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        options:
+          map: false
+      json_serializable:
+        options:
+          explicit_to_json: true
+          field_rename: snake
+          any_map: false
